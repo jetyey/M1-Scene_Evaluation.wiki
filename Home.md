@@ -1,5 +1,8 @@
 Welcome to the M1---Scene-Evaluation
 
+Members:
+DE JESUS, Jethro
+ZEKRI, Ramdane
 
 ## Aims & Objectives of the project
 
